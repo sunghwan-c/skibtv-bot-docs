@@ -5,8 +5,18 @@
 // {type: "image", url: ""}
 window.guideMedia = {
   "cc-extra": [],
-  "cc-guide": [],
-  "dub-guide": [],
+  "cc-guide": [
+    {
+      type: "video",
+      url: "https://cdn.discordapp.com/attachments/1401977182028431530/1577770846456647770/skibtv-docs-cc.mov?ex=6b11c51b&is=6b10739b&hm=6ebce779b0727af5acdf84cba9a8a8e1866e670842d8274eb430fd8ebd6c04b8&",
+    },
+  ],
+  "dub-guide": [
+    {
+      type: "video",
+      url: "https://cdn.discordapp.com/attachments/1401977182028431530/1577773814669123601/skibtv-docs-dub.mov?ex=6b11c7df&is=6b10765f&hm=e97b9debbd7b253eb60eb597295a9a8afc4ba4b2221192bee13f19adcefa343d&",
+    },
+  ],
   "misc-extra": [],
   "addshow-guide": [],
   "outages-extra": [],
