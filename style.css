@@ -1,17 +1,13 @@
 :root {
   color-scheme: dark;
-  --bg: #151617;
-  --panel: #1b1c1e;
-  --line: #343537;
-  --text: #f5f4f0;
-  --muted: #b1b0ad;
-  --accent: #edd991;
-  font:
-    100%/1.55 Inter,
-    -apple-system,
-    BlinkMacSystemFont,
-    "Segoe UI",
-    sans-serif;
+  --bg: #291f2a;
+  --panel: #302632;
+  --line: #514451;
+  --text: #fbf4ee;
+  --muted: #ccbdc5;
+  --accent: #ffbf99;
+  --display: Georgia, "Times New Roman", serif;
+  font: 100%/1.65 Verdana, Geneva, sans-serif;
   background: var(--bg);
   color: var(--text);
 }
@@ -48,7 +44,7 @@ svg {
   position: fixed;
   inset: 0 auto 0 0;
   width: 250px;
-  background: #101112;
+  background: #211923;
   border-right: 1px solid var(--line);
   display: flex;
   flex-direction: column;
@@ -59,7 +55,8 @@ svg {
   align-items: center;
   gap: 8px;
   text-decoration: none;
-  font-weight: 750;
+  font-family: var(--display);
+  font-weight: 700;
   font-size: 23px;
   letter-spacing: -1px;
   height: 76px;
@@ -74,7 +71,7 @@ svg {
 }
 .brand span {
   font-weight: 450;
-  color: #c4c3bf;
+  color: #d4c5cb;
 }
 nav {
   padding: 18px 15px;
@@ -89,43 +86,41 @@ nav > a {
   margin-bottom: 3px;
   border-radius: 6px;
   text-decoration: none;
-  color: #ccc;
+  color: #ded0d6;
   font-size: 14px;
   font-weight: 550;
 }
 nav > a svg {
   width: 18px;
-  color: #aaa;
+  color: var(--muted);
 }
 nav > a:hover,
 .subnav a:hover {
-  background: #252627;
+  background: #392d39;
   color: white;
 }
 nav > a.selected {
-  background: #2a2924;
+  background: #47313b;
   color: var(--accent);
-  border-color: #403d31;
+  border-color: #704f58;
 }
 .selected svg {
   color: inherit;
 }
 nav h3,
 .eyebrow {
-  font:
-    600 12px/1.4 ui-monospace,
-    Menlo,
-    monospace;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
+  font-size: 0.875rem;
+  font-weight: 700;
 }
 nav h3 {
-  color: #949594;
+  font-family: var(--display);
+  font-size: 1rem;
+  color: var(--muted);
   margin: 29px 14px 10px;
 }
 .subnav {
   margin-left: 22px;
-  border-left: 1px solid #424244;
+  border-left: 1px solid var(--line);
   padding-left: 12px;
 }
 .subnav a {
@@ -133,14 +128,14 @@ nav h3 {
   padding: 7px 8px;
   text-decoration: none;
   font-size: 14px;
-  color: #bbb;
+  color: var(--muted);
 }
 .railfoot {
   margin-top: auto;
-  border-top: 1px solid #292a2b;
+  border-top: 1px solid var(--line);
   padding: 20px 24px;
   font-size: 12px;
-  color: #9a9a98;
+  color: var(--muted);
   display: flex;
   align-items: center;
   gap: 9px;
@@ -162,7 +157,7 @@ header {
 }
 header span,
 header i {
-  color: #999;
+  color: var(--muted);
   font-style: normal;
 }
 #menubtn {
@@ -173,38 +168,11 @@ main {
   margin: auto;
   padding: 34px clamp(22px, 4vw, 66px) 60px;
 }
-.hero {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-  border: 1px solid #3a3b39;
-  background: #202122;
-  border-radius: 12px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 36px clamp(22px, 3vw, 45px);
-  min-height: 216px;
-}
-.hero:after {
-  content: "";
-  position: absolute;
-  inset: 0 0 0 48%;
-  z-index: -1;
-  background-image: radial-gradient(#4c4b45 1px, transparent 1px);
-  background-size: 9px 9px;
-  mask-image: linear-gradient(90deg, transparent, #000 70%);
-}
 .eyebrow {
   color: var(--accent);
   display: flex;
   align-items: center;
   gap: 9px;
-}
-.eyebrow span {
-  width: 18px;
-  height: 2px;
-  background: currentColor;
 }
 h1,
 h2,
@@ -212,94 +180,34 @@ h3,
 p {
   margin: 0;
 }
-.hero h1,
 article h1 {
   letter-spacing: -0.055em;
   font-size: clamp(40px, 4.5vw, 68px);
   line-height: 1.12;
   margin: 12px 0;
 }
-.hero h1 span {
-  color: var(--accent);
-}
-.hero p,
 .card p,
 article p,
 article li {
-  color: #c3c3c0;
-}
-.art {
-  position: relative;
-  width: 150px;
-  height: 126px;
-  flex: none;
-  margin: 0 4%;
-  filter: drop-shadow(5px 6px 0 #111);
-  transform: rotate(-5deg);
-}
-.set {
-  position: absolute;
-  inset: 30px 0 8px;
-  background: #d8cfad;
-  border: 4px solid #121313;
-  border-radius: 12px;
-  display: flex;
-  padding: 7px;
-  gap: 7px;
-  box-shadow:
-    inset -4px -4px #9a9176,
-    inset 2px 2px #f0ead4;
-}
-.screen {
-  flex: 1;
-  background: repeating-linear-gradient(#333938 0 3px, #292e2d 3px 5px);
-  border: 4px solid #151716;
-  border-radius: 16% / 20%;
-  display: grid;
-  place-items: center;
-  box-shadow: inset 3px 3px #202322;
-}
-.triangle {
-  width: 0;
-  border-top: 16px solid transparent;
-  border-bottom: 16px solid transparent;
-  border-left: 25px solid var(--accent);
-  filter: drop-shadow(2px 2px #141414);
-}
-.knobs {
-  line-height: 1;
-  color: #33362f;
-  text-align: center;
-  font-size: 15px;
-}
-.knobs hr {
-  border: 0;
-  border-top: 2px solid #8c8875;
-  margin: 5px 0;
-}
-.antenna {
-  border-bottom: 4px solid #c6bfaa;
-  border-right: 4px solid #c6bfaa;
-  width: 33px;
-  height: 33px;
-  position: absolute;
-  left: 50px;
-  top: -9px;
-  transform: rotate(45deg);
-}
-.feet {
-  position: absolute;
-  bottom: 3px;
-  left: 17px;
-  width: 114px;
-  height: 7px;
-  border-inline: 14px solid #a39e88;
+  color: #e6dce0;
 }
 .heading {
   display: flex;
   align-items: center;
   gap: 14px;
   margin: 30px 0 15px;
+}
+.heading:first-child {
+  margin-top: 0;
+}
+.heading h1, .heading h2, article h1, article h2 {
+  font-family: var(--display);
+  font-weight: 400;
+}
+.heading h1 {
+  font-size: clamp(2.4rem, 4vw, 3.5rem);
+  line-height: 1.2;
+  letter-spacing: -0.035em;
 }
 .heading h2 {
   font-size: 24px;
@@ -311,13 +219,9 @@ article li {
   background: var(--line);
   flex: 1;
 }
-.heading small,
 .card small {
-  font:
-    12px/1.4 ui-monospace,
-    Menlo,
-    monospace;
-  color: #aaa;
+  font-size: 0.875rem;
+  color: var(--muted);
 }
 .grid {
   display: grid;
@@ -328,7 +232,7 @@ article li {
   display: block;
   padding: 20px;
   border: 1px solid var(--line);
-  border-radius: 9px;
+  border-radius: 2px;
   background: var(--panel);
   text-decoration: none;
   transition:
@@ -336,32 +240,24 @@ article li {
     border-color 0.15s;
 }
 .card:hover {
-  background: #222325;
-  border-color: #81795d;
+  background: #3d303d;
+  border-color: #a37d83;
 }
 .cardtop {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 6px;
+  justify-content: flex-start;
+  gap: 10px;
 }
 .tile {
-  background: #2d2b24;
+  display: flex;
   color: var(--accent);
-  border: 1px solid #413e30;
-  width: 38px;
-  height: 38px;
-  border-radius: 8px;
-  display: grid;
-  place-items: center;
 }
+.card h2,
 .card h3 {
-  font:
-    650 clamp(16px, 1.35vw, 21px)/1.4 ui-monospace,
-    Menlo,
-    monospace;
-  letter-spacing: -0.8px;
-  margin: 16px 0 7px;
+  font: 400 clamp(1.4rem, 2vw, 1.75rem)/1.2 var(--display);
+  letter-spacing: -0.025em;
+  margin: 16px 0 8px;
 }
 .card p {
   font-size: 16px;
@@ -399,7 +295,7 @@ article a {
 }
 code,
 pre {
-  background: #2b2c2d;
+  background: #3b303c;
   border-radius: 4px;
   padding: 0.12em 0.3em;
   color: #eee;
@@ -409,18 +305,18 @@ pre {
   overflow: auto;
 }
 .note {
-  border-left: 3px solid var(--accent);
-  background: #2d2b23;
+  border-left: 3px solid #a2ceb0;
+  background: #303b35;
   padding: 14px 18px;
   border-radius: 4px;
   margin: 16px 0;
 }
 .note b {
-  color: var(--accent);
+  color: #b8e4c6;
 }
 .note.red {
   border-color: #e48c8c;
-  background: #302425;
+  background: #492932;
 }
 .note.red b {
   color: #f1a9a9;
@@ -439,9 +335,6 @@ figcaption {
 @media (max-width: 1190px) {
   .grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .art {
-    margin-right: 0;
   }
 }
 @media (max-width: 800px) {
@@ -489,32 +382,8 @@ figcaption {
   .grid {
     grid-template-columns: 1fr;
   }
-  .hero {
-    padding: 24px 18px;
-    min-height: 190px;
-  }
-  .hero p {
-    max-width: 95%;
-    font-size: 16px;
-  }
-  .art {
-    position: absolute;
-    right: 15px;
-    top: 9px;
-    transform: scale(0.39) rotate(-5deg);
-    transform-origin: top right;
-  }
-  .wide {
-    display: none;
-  }
-  .hero h1 {
-    font-size: 42px;
-  }
   .card {
     padding: 16px 18px;
-  }
-  .card h3 {
-    font-size: 19px;
   }
   .heading {
     margin-top: 24px;
