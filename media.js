@@ -32,7 +32,12 @@ window.guideMedia = {
     },
   ],
   "play-extra": [],
-  "playlist-guide": [],
+  "playlist-guide": [
+    {
+      type: "video",
+      url: "https://cdn.discordapp.com/attachments/1401977182028431530/1577785221019865138/skibtv-docs-makeplaylist.mov?ex=6b11d27e&is=6b1080fe&hm=33bf960d29f56cb9f93b6f46dbbe0f72c769022de178950132794daa5aa4a975&",
+    },
+  ],
   "playlist-selections": [
     {
       type: "image",
@@ -46,7 +51,12 @@ window.guideMedia = {
     },
   ],
   "playlist-extra": [],
-  "playlist-movies": [],
+  "playlist-movies": [
+    {
+      type: "video",
+      url: "https://cdn.discordapp.com/attachments/1401977182028431530/1577786855817220147/skibtv-docs-makeplaylist-movies.mov?ex=6b11d404&is=6b108284&hm=c2f01b6fb58514f52fb2e636c054a525b24b81aa0b164d1c073a271b7b0f1fea&",
+    },
+  ],
   "playlist-show": [
     {
       type: "image",
@@ -134,7 +144,12 @@ window.guideMedia = {
   // playlist.html
   "playlist-title-images": [],
   "playlist-movies-images": [],
-  "playlist-tv-shows-images": [],
+  "playlist-tv-shows-images": [
+    {
+      type: "video",
+      url: "https://cdn.discordapp.com/attachments/1401977182028431530/1577787629171118220/8mb.video-3cb-WqUhgDCY.mp4?ex=6b11d4bc&is=6b10833c&hm=4fe38e8a7e7b35d62d0a0cbe9e051b358faa6bd76b97d0045850c883307b9307&",
+    },
+  ],
   "playlist-finalize-images": [],
 
   // queue.html
