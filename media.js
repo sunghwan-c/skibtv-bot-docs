@@ -27,7 +27,12 @@ window.guideMedia = {
   ],
   "playlist-extra": [],
   "playlist-movies": [],
-  "playlist-show": [],
+  "playlist-show": [
+    {
+      type: "image",
+      url: "https://media.discordapp.net/attachments/1401977182028431530/1577769135243268218/makeplaylistaddwholeshow.png?ex=6b11c383&is=6b107203&hm=46b4eb4560eba3372cc23230ab2053f4625256f8e50ea6739f2e125bd2f56349&=&format=webp&quality=lossless&width=1024&height=747",
+    },
+  ],
   "playlist-choose-another-show": [
     {
       type: "image",
