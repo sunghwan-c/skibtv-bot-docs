@@ -85,7 +85,5 @@ window.guideMedia = {
   "remote-repeat-one-images": [
     "https://media.discordapp.net/attachments/1401977182028431530/1577575410760421528/repeatone.png?ex=6b110f17&is=6b0fbd97&hm=575c7d477fec95b7e0f635c978a31e9f65b81ba6ae4cb6ac591469915097fbfa&=&format=webp&quality=lossless&width=640&height=390",
   ],
-  "remote-repeat-off-images": [
-    "https://media.discordapp.net/attachments/1401977182028431530/1577575410357772378/repeatoff.png?ex=6b110f17&is=6b0fbd97&hm=e807dd0be21abb4e49ec6da66954a4f50f2584b4ebb5793dd63cfd961d94d574&=&format=webp&quality=lossless&width=640&height=390",
-  ],
+  "remote-repeat-off-images": ["https://i.imgur.com/qhA3HCu.png"],
 };
