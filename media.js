@@ -47,8 +47,18 @@ window.guideMedia = {
     },
   ],
   "queue-extra": [],
-  "queue-guide": [],
-  "library-guide": [],
+  "queue-guide": [
+    {
+      type: "video",
+      url: "https://cdn.discordapp.com/attachments/1401977182028431530/1577621629796614214/skibtv-queue-command.mov?ex=6b113a23&is=6b0fe8a3&hm=48e641a1cca507ad23c04eab435b558179f95ec97c874de05a1f981f933d0b68&",
+    },
+  ],
+  "library-guide": [
+    {
+      type: "video",
+      url: "https://cdn.discordapp.com/attachments/1401977182028431530/1577623654856917012/skibtv-library-command.mov?ex=6b113c06&is=6b0fea86&hm=39de29a94f17d662130fb52f471e31681728b8beecbd34e832a6d27fa8940f04&",
+    },
+  ],
   "remote-extra": [],
 
   // Image slots immediately below each guide title and subsection heading.
