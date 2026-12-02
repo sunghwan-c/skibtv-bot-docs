@@ -63,12 +63,6 @@ svg {
   padding: 0 25px;
   flex: none;
 }
-.brand svg {
-  color: var(--accent);
-  width: 32px;
-  height: 32px;
-  margin-right: 3px;
-}
 .brand span {
   font-weight: 450;
   color: #c9c9c9;
