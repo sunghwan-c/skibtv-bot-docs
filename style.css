@@ -308,6 +308,13 @@ pre {
 .note b {
   color: #b8e4c6;
 }
+.note.example {
+  border-color: #e6c653;
+  background: #38321e;
+}
+.note.example b {
+  color: #f6dd7c;
+}
 .note.red {
   border-color: #e48c8c;
   background: #492932;
