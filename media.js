@@ -25,7 +25,12 @@ window.guideMedia = {
     },
   ],
   "outages-extra": [],
-  "play-guide": [],
+  "play-guide": [
+    {
+      type: "video",
+      url: "https://cdn.discordapp.com/attachments/1401977182028431530/1577777484953428018/skibtv-docs-play.mov?ex=6b11cb4a&is=6b1079ca&hm=8ed6ff8cc910a158a8b692ab4c379428bf6e82fb0ebca21b29e88a9fe152fe51&",
+    },
+  ],
   "play-extra": [],
   "playlist-guide": [],
   "playlist-selections": [
@@ -101,10 +106,30 @@ window.guideMedia = {
 
   // play.html
   "play-title-images": [],
-  "play-choose-images": [],
-  "play-movie-images": [],
-  "play-playlist-images": [],
-  "play-tv-show-images": [],
+  "play-choose-images": [
+    {
+      type: "image",
+      url: "https://media.discordapp.net/attachments/1401977182028431530/1577781464412459279/fdfadfdasfafds_waifu2x_photo_noise3_scale.png?ex=6b11cefe&is=6b107d7e&hm=99516b2a67d4b667bafd691f3c62366e75a8af584448be17016d4810d813309b&=&format=webp&quality=lossless&width=1280&height=543",
+    },
+  ],
+  "play-movie-images": [
+    {
+      type: "video",
+      url: "https://cdn.discordapp.com/attachments/1401977182028431530/1577778144838946928/skibtv-docs-play-movie.mov?ex=6b11cbe7&is=6b107a67&hm=3c7ba66ca9969275d594d4111490dfb60ee8bc063c2522e629ccfc061cb72f8c&",
+    },
+  ],
+  "play-playlist-images": [
+    {
+      type: "video",
+      url: "https://cdn.discordapp.com/attachments/1401977182028431530/1577778753151570031/skibtv-docs-play-playlist.mov?ex=6b11cc78&is=6b107af8&hm=54d99336cbd3d3935767d441f49562c363aab11f6b053d728e1b366ec02d22bc&",
+    },
+  ],
+  "play-tv-show-images": [
+    {
+      type: "video",
+      url: "https://cdn.discordapp.com/attachments/1401977182028431530/1577779663831441532/skibtv-docs-play-tvshow.mov?ex=6b11cd51&is=6b107bd1&hm=66c1ea2e33790fe8341b85e1143f833ba2d6219270876353a2c7ca30799f5b2c&",
+    },
+  ],
 
   // playlist.html
   "playlist-title-images": [],
