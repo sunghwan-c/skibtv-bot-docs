@@ -23,7 +23,10 @@ document.addEventListener("click", (event) => {
 });
 document.querySelector("nav .selected")?.setAttribute("aria-current", "page");
 for (const slot of document.querySelectorAll("[data-media]")) {
-  for (const item of window.guideMedia[slot.dataset.media] || []) {
+  const heading = slot.closest("section, article")?.querySelector("h1, h2");
+  for (const entry of window.guideMedia[slot.dataset.media] || []) {
+    const item = typeof entry === "string" ? { url: entry } : entry;
+    if (!item || typeof item.url !== "string" || !item.url.trim()) continue;
     const figure = document.createElement("figure");
     const element = document.createElement(
       item.type === "video" ? "video" : "img",
@@ -32,9 +35,14 @@ for (const slot of document.querySelectorAll("[data-media]")) {
       element.controls = true;
       element.playsInline = true;
       element.preload = "metadata";
-      element.setAttribute("aria-label", item.description);
+      element.setAttribute("aria-label", item.description || heading?.textContent || "Video guide");
     } else {
-      element.alt = item.description;
+      element.alt = item.description || (heading ? heading.textContent + " screenshot" : "Guide screenshot");
+      if (item.fallback) {
+        element.addEventListener("error", () => {
+          element.src = item.fallback;
+        }, { once: true });
+      }
       element.loading = "lazy";
     }
     element.src = item.url;
