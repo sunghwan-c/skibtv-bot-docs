@@ -284,11 +284,6 @@ article h2 {
   letter-spacing: -0.7px;
   margin-bottom: 7px;
 }
-.control-emoji {
-  width: 1em;
-  height: 1em;
-  vertical-align: -0.12em;
-}
 article a {
   color: var(--accent);
 }
