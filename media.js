@@ -18,7 +18,12 @@ window.guideMedia = {
     },
   ],
   "misc-extra": [],
-  "addshow-guide": [],
+  "addshow-guide": [
+    {
+      type: "video",
+      url: "https://cdn.discordapp.com/attachments/1401977182028431530/1577773788114849812/skibtv-docs-addshow.mov?ex=6b11c7d8&is=6b107658&hm=31df0c40076538ea0eb027a3c85804c0aef7477a1f3a1b9e6756c464e6280d0a&",
+    },
+  ],
   "outages-extra": [],
   "play-guide": [],
   "play-extra": [],
