@@ -2,6 +2,7 @@
 // Example: "remote-pause-images": ["media/pause.png"],
 // Example entry: {type: "video", url: "media/guide.mp4", description: "Choosing a movie"}
 // Use type "image" for pictures. An optional caption appears below the media.
+// {type: "image", url: ""}
 window.guideMedia = {
   "cc-extra": [],
   "cc-guide": [],
@@ -12,11 +13,39 @@ window.guideMedia = {
   "play-guide": [],
   "play-extra": [],
   "playlist-guide": [],
-  "playlist-selections": [],
-  "playlist-dropdown": [],
+  "playlist-selections": [
+    {
+      type: "image",
+      url: "https://media.discordapp.net/attachments/1401977182028431530/1577587349959868447/makeplaylistselection.png?ex=6b111a36&is=6b0fc8b6&hm=150e6cfec66f9fdd1e591e5db336d9494687f9905d188d68ad1bc2aeeb1a8ab5&=&format=webp&quality=lossless&width=1024&height=747",
+    },
+  ],
+  "playlist-dropdown": [
+    {
+      type: "image",
+      url: "https://media.discordapp.net/attachments/1401977182028431530/1577589730340765737/makeplaylistselecteddropdown.png?ex=6b111c6d&is=6b0fcaed&hm=a4ddae16f2a2b03511390541b8a06ac7ee4138cbad1cd7d50465f8ed575e812b&=&format=webp&quality=lossless&width=1024&height=748",
+    },
+  ],
   "playlist-extra": [],
   "playlist-movies": [],
   "playlist-show": [],
+  "playlist-choose-another-show": [
+    {
+      type: "image",
+      url: "https://media.discordapp.net/attachments/1401977182028431530/1577587349544509491/makeplaylistchooseanothershow.png?ex=6b111a36&is=6b0fc8b6&hm=e1062ae911b7377f6d64b8d2d10dbc5b579443afd8c8684904436a381b8f30a6&=&format=webp&quality=lossless&width=1024&height=747",
+    },
+  ],
+  "playlist-add-movie": [
+    {
+      type: "image",
+      url: "https://media.discordapp.net/attachments/1401977182028431530/1577590723958669322/makeplaylistmovies.png?ex=6b111d5a&is=6b0fcbda&hm=acfd951dd1742cf5374fc39163e72e2b3a317dfb2926b803baed0c374e698ebf&=&format=webp&quality=lossless&width=1024&height=747",
+    },
+  ],
+  "playlist-create-warning": [
+    {
+      type: "image",
+      url: "https://media.discordapp.net/attachments/1401977182028431530/1577587348663697469/makeplaylistcreateplaylist.png?ex=6b111a36&is=6b0fc8b6&hm=42bba47321691b4b6979b4f791fe57b4c34a35b2eeb8bd7e661f49751a7df6f7&=&format=webp&quality=lossless&width=1024&height=747",
+    },
+  ],
   "queue-extra": [],
   "queue-guide": [],
   "library-guide": [],
