@@ -1,108 +1,98 @@
-// For images, paste a direct image URL or a project-relative path into the array.
-// Example: "remote-pause-images": ["media/pause.png"],
-// Example entry: {type: "video", url: "media/guide.mp4", description: "Choosing a movie"}
-// Use type "image" for pictures. An optional caption appears below the media.
-// {type: "image", url: ""}
+// Media paths are relative to each guide page.
 window.guideMedia = {
   "cc-extra": [],
   "cc-guide": [
     {
       type: "video",
-      url: "https://files.catbox.moe/0c73wm.mov",
+      url: "assets/skibtv-docs-cc.mov",
     },
   ],
   "dub-guide": [
     {
       type: "video",
-      url: "https://files.catbox.moe/dosuqr.mov",
+      url: "assets/skibtv-docs-dub.mov",
     },
   ],
   "misc-extra": [],
   "addshow-guide": [
     {
       type: "video",
-      url: "https://files.catbox.moe/i9b25f.mov",
+      url: "assets/skibtv-docs-addshow.mov",
     },
   ],
   "outages-extra": [],
   "play-guide": [
     {
       type: "video",
-      url: "https://files.catbox.moe/mdrhbb.mov",
+      url: "assets/skibtv-docs-play.mov",
     },
   ],
   "play-extra": [],
   "playlist-guide": [
     {
       type: "video",
-      url: "https://files.catbox.moe/ywoj4d.mov",
+      url: "assets/skibtv-docs-makeplaylist.mov",
     },
   ],
   "playlist-selections": [
     {
       type: "image",
-      url: "https://files.catbox.moe/xn16vj.png",
+      url: "assets/makeplaylistselection.png",
     },
   ],
   "playlist-dropdown": [
     {
       type: "image",
-      url: "https://files.catbox.moe/qyrahr.png",
+      url: "assets/makeplaylistselecteddropdown.png",
     },
   ],
   "playlist-extra": [],
   "playlist-movies": [
     {
       type: "video",
-      url: "https://files.catbox.moe/10o3jp.mov",
+      url: "assets/skibtv-docs-makeplaylist-movies.mov",
     },
   ],
   "playlist-show": [
     {
       type: "image",
-      url: "https://files.catbox.moe/lp3uzt.png",
+      url: "assets/makeplaylistaddwholeshow.png",
     },
   ],
   "playlist-choose-another-show": [
     {
       type: "image",
-      url: "https://files.catbox.moe/gvozfv.png",
+      url: "assets/makeplaylistchooseanothershow.png",
     },
   ],
   "playlist-add-movie": [
     {
       type: "image",
-      url: "https://files.catbox.moe/wmyycd.png",
+      url: "assets/makeplaylistmovies.png",
     },
   ],
   "playlist-create-warning": [
     {
       type: "image",
-      url: "https://files.catbox.moe/ns6hax.png",
+      url: "assets/makeplaylistcreateplaylist.png",
     },
   ],
   "queue-extra": [],
   "queue-guide": [
     {
       type: "video",
-      url: "https://files.catbox.moe/4a0asb.mov",
+      url: "assets/skibtv-queue-command.mov",
     },
   ],
   "library-guide": [
     {
       type: "video",
-      url: "https://files.catbox.moe/7lut9x.mov",
+      url: "assets/skibtv-library-command.mov",
     },
   ],
-  "remote-extra": [
-    // {
-    //   type: "image",
-    //   url: "https://files.catbox.moe/evy3re.png",
-    // },
-  ],
+  "remote-extra": [],
 
   // Image slots immediately below each guide title and subsection heading.
-  // Example: "remote-pause-images": [{type: "image", url: "media/pause.png", description: "Pause button on the remote"}],
   // cc.html
   "cc-title-images": [],
   "cc-cc-images": [],
@@ -124,25 +114,25 @@ window.guideMedia = {
   "play-choose-images": [
     {
       type: "image",
-      url: "https://files.catbox.moe/xshmq5.png",
+      url: "assets/play-selections.png",
     },
   ],
   "play-movie-images": [
     {
       type: "video",
-      url: "https://files.catbox.moe/cp957x.mov",
+      url: "assets/skibtv-docs-play-movie.mov",
     },
   ],
   "play-playlist-images": [
     {
       type: "video",
-      url: "https://files.catbox.moe/9haps9.mov",
+      url: "assets/skibtv-docs-play-playlist.mov",
     },
   ],
   "play-tv-show-images": [
     {
       type: "video",
-      url: "https://files.catbox.moe/9azddp.mov",
+      url: "assets/skibtv-docs-play-tvshow.mov",
     },
   ],
 
@@ -152,7 +142,7 @@ window.guideMedia = {
   "playlist-tv-shows-images": [
     {
       type: "video",
-      url: "https://files.catbox.moe/qmto6o.mov",
+      url: "assets/skibtv-docs-makeplaylist-tvshow.mov",
     },
   ],
   "playlist-finalize-images": [],
@@ -163,59 +153,59 @@ window.guideMedia = {
   "queue-library-images": [],
 
   // remote.html
-  "remote-title-images": [],
+  "remote-title-images": ["assets/remote-title.png"],
   "remote-prev-ep-images": [
     {
       type: "image",
-      url: "https://files.catbox.moe/twf4or.png",
+      url: "assets/prevep.png",
     },
   ],
   "remote-next-ep-images": [
     {
       type: "image",
-      url: "https://files.catbox.moe/mlfo6w.png",
+      url: "assets/nextep.png",
     },
   ],
   "remote-back-images": [
     {
       type: "image",
-      url: "https://files.catbox.moe/l6mf8o.png",
+      url: "assets/back10.png",
     },
   ],
   "remote-forward-images": [
     {
       type: "image",
-      url: "https://files.catbox.moe/n9xwt1.png",
+      url: "assets/forward10.png",
     },
   ],
   "remote-pause-images": [
     {
       type: "image",
-      url: "https://files.catbox.moe/rht2ui.png",
+      url: "assets/pause.png",
     },
   ],
   "remote-resume-images": [
     {
       type: "image",
-      url: "https://files.catbox.moe/1b9a7s.png",
+      url: "assets/resume.png",
     },
   ],
   "remote-repeat-all-images": [
     {
       type: "image",
-      url: "https://files.catbox.moe/1aua25.png",
+      url: "assets/repeatall.png",
     },
   ],
   "remote-repeat-one-images": [
     {
       type: "image",
-      url: "https://files.catbox.moe/pa4o6w.png",
+      url: "assets/repeatone.png",
     },
   ],
   "remote-repeat-off-images": [
     {
       type: "image",
-      url: "https://files.catbox.moe/17nmtt.png",
+      url: "assets/repeatoff.png",
     },
   ],
 };
